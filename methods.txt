@@ -1,0 +1,27 @@
+There are two common methods:
+
+1. GET
+<form method="get">
+
+If the user searches:
+
+Hyderabad
+
+URL becomes:
+
+http://127.0.0.1:8000/?city=Hyderabad
+
+You can see the data in the URL.
+
+2. POST
+<form method="post">
+
+If the user searches:
+
+Hyderabad
+
+URL remains:
+
+http://127.0.0.1:8000/
+
+Data is sent in the request body (hidden from the URL)
